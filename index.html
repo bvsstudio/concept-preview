@@ -1,3 +1,4 @@
+<!-- StatiCrypt password template, customized for the preview: remember-me always on, box hidden. -->
 <!DOCTYPE html>
 <html class="staticrypt-html">
     <head>
@@ -185,7 +186,7 @@
                 <div class="staticrypt-form">
                     <div class="staticrypt-instructions">
                         <p class="staticrypt-title">Preview</p>
-                        <p>Enter the password you were given.</p>
+                        <p>Enter the password you were given. You only need it once on this device.</p>
                     </div>
 
                     <hr class="staticrypt-hr" />
@@ -209,8 +210,8 @@
                         </div>
 
                         <label id="staticrypt-remember-label" class="staticrypt-remember hidden">
-                            <input id="staticrypt-remember" type="checkbox" name="remember" />
-                            Remember me for 30 days
+                            <input id="staticrypt-remember" type="checkbox" name="remember" checked />
+                            Remember me
                         </label>
 
                         <input type="submit" class="staticrypt-decrypt-button" value="Open" />
@@ -821,7 +822,7 @@ exports.init = init;
                 templateToggleAltShow = "Show password",
                 templateToggleAltHide = "Hide password",
                 isRememberEnabled = true,
-                staticryptConfig = {"staticryptEncryptedMsgUniqueVariableName":"b98d4c09e8db0b35d7fba1f914fccf3ddc2ae10235cd0c89f149f9cee76641b98e6d2d67a78f5c0727c87e2e2cc2de2d1f852f048d548173e3b420b663dcb272d5c53a6a63b30579f036cfe9012f1a94bfdfb2eee704c06a216b276e52f1d986c9cc6eb54c5d75e30a6ed22b17e2733dc27bd333b12d2bbf33bf7105a480fca62c2c3d78d13b9cd04182bd560f757488a862bc9ef592869bc53c270a9903bae9ef019c57473dcbb804d9be3366b900fc6f749acf3439a58410cbc743117b848a422730235f80d96334db145ccd33804fef9ccfd85600efb5d3a00997e9ecd167f12b223a37f2a8da95ec4abbe1f13204513fa7d15ed54e564ea225007d4317cbecf5688c60b27f8f2e10f900bbd5b0290715303021a17988b81488cba690aa9fb8a1c45f043c0e7680a19387efe12e280664a7732ac968ef1fd0801268dc722b7216bbe50dfe58bb0dc86b7e836d02e6d9f32738081148847a4223d833da89adedb576c4055abf63fbd8a3d29c4a15058af28880fb2f2fe133c7223a25e844e76d32a333e68e3f6ae673dd9f00890ecd44b4d57dae9ac211412cb66df6fbb0887eaff67d1b8c817c3aa1b310b3291f7f9d3fa494d4bf1f11398c8089875527984fa3f10339aa7c1e033b245e60d8745627cbf21356031594c7918e443c7fd1c232c2fd9f6bbeb573a9342c848f49724777e46c39efc37c03eaa19ff7498c9477c7c2e4eb52e30d570c8c1bb7b1e97d7e9e294763c09df7f8687d3cb0ff375c54c1c4297a37cd904729af9983d36f5825a4ad99e50b039bbd84c2fa6e3f44ffc1f81c28555ffc7dc090f3a95bf0ab1848b45d9f5e87e9498203f895f13198610d86755328821cb7c4d5231df6f4f59a8ef06c772a8ac1c6eced5b3491d2cdbc5465038f95cbf714af0a412bdaecef1dc76c1e6f4551315ce0da64ec946ecebe2b210849bd0f345c7adfef3d3a0036b45499a97263b8bfe356ff47902189070ceac02a8cc73354e25a783ce1255caf815fac03fa3b98a432d689e8db31c8ef21667da3b4382f22f529e81b6f04db4c5fdfdb127931f5e71825b6e5e7d37c0af8d723bb387db639e1e2b00b19f4017d4e7eb115a4d883e4cd671db6b85d24fa743a0ec93bd6eea09a43d1d8283a88c75fae94b64553b14f25d5f8bbcd5dbd3dc50e8a0c4fcdafa55369097c6d288743a393c086c21ff5f92d0737562a3b44c93c927d7d834ac66764a45f44289617e53408110b3014955a6c0488664c73a36d9d5141920efb1840880f859d838a085db6d8f28c7b6a4c9bfebfdf9ed20983cd6c724f616dbc0357b762b49288c8eb2ca93f1ace5069cce3ecfba8eccc94224898899e8b5358a6e6090322203e6472c6711c6b72ed3565cedcf35b87e6b5d2cea68eae70380febb746311063a3e721cca08ec873204afc2fc6034e6035a2780ae022d912943e99f69814c0ee9a86b3db03e550c1bb4a1d638e2f832eafa0264f131bf04e668e02bf7226f929a162927a3c31ce69df2960fd73de04a548a6264253167a714ba8c7afb318238d97f7aeaa5c11181578b3171f80dce62ce13d6a89d103b3732241bd739a7cbe822de1245d3a1bf512e2333f2aaab98418fb449b85697e03eb5425731ae7d1494b3a7f9a4c70c6550b072a46498ae8e23f697e1f35bccd2c89bc5138ffbc40ff3a8a5cf979426c3cc035015314aae3daf6c9fb8bda5f64bfb70e5c188f99a29ca50b87faaf1575b782ac6678e28cc447d8e7ed87b75f94e403910e82820773e3b011e525f599777645414d7c7c86ef2941b1874f6401d08cc8c1392f28764983b2e854ec1f967b5bae7e6fd2c0df08a19ee8ca18327999304d275ccd7f983c70f029ebb4c8c5bc4b0ae222af668a7d81169b5576ab2f301d18d09f2bb73f2ead974e181d9307796531247de0e93eaeb8b6ea656a6efb1f6791b2ff594934c45526f3a385b2a5ac397c79519d979d8813872870b0b77d00ccf601a5abf11ed117f000f966283f7a0bf7820d1acb9c73b9c27f8afafe4ae0df1ed57ec65721d16c1809770152a7bfb2da73dc9cf61c5a2ca0ae41dda56b24c765d86cfb0814796a08f39589f4543d0866e69e22a674a3d1b6cf6f3020721a240cc438365aa9510bda15cb181e4bc8fe5bab89251ec1a8ba435f87966e7c4c6701443d8a9eefe2bbb3c5ba023207a628bd47934d64fdfc1e249aa4426776477ea41d086f9062994ba2de48ee2384c3557f574bf8c63d33fe261df4d4989a86d757ff8fdbef32f05abd8b19f764b819059bea209d4b33cc6650e424036ec44111a32fd7ab30e15a8d22c39a1e875baa10e81537d0393f413e287fb3243a211f89f6ce2a36aaefba9347cfc1a453fe7269ce6e0d348957e9a3dfadece73e4a12ceefb7ed47f60719add71a6ff7fc66948542cf40202462320c89cc72bafa21297fd005c165e56bcd792e2439f0a7bca0ccddffe4a8ab42d8194930905fde670c2f6d5420b1391ffeef55e8a18cddc21778a7c9a2bbc72aca3264545ba491ba6c0ecc4f2eecda67ae0df72816feee1cc244e6b67bd1d72100cfd06d19ed45b2548e38ec31108b061f5c27029a9bc1a72801372285481496131b78ee382fab9c08b01d2454b4b062417731be1e9c68ba4712792275ef71c0d648b4e29e32f08bbcd089a8fd5e1d206d27661ac453667d0bb1bf83a209c48db651aad846778755cb2f394200377d154f4da4f126ac7219f47da41513ff3f1e0d4b1347f01bf04f2749d5c060cc28c05c1571b4497227715ae4936afd6fce0599508f53178794cb12f650d8bb17f575543d65576814f82a8087f669b0d2d585c7c532fbf631bb5352","isRememberEnabled":true,"rememberDurationInDays":30,"staticryptSaltUniqueVariableName":"6cea49b67af179305293a23c2d3302db"};
+                staticryptConfig = {"staticryptEncryptedMsgUniqueVariableName":"4917dd60cbfd4e2137810c03347acea94d6f2f4c21ce0044c1cafaf35663d8da5123397eb1b279f364e5ef223671158c6de4cbf140283fc18c545392fda734549490886efc9ca651b121ea746a799322a0b877772fe2ab504b37c989cf595bf865012708c0440d9e7d3dff2c476ccb73aeb56c04b66f8f0b698b4f3cbcc8ece0ec9dcf5f6646c23c8c8ecb504e23ef458ac5523118f7bcbd13f51ea61b4cf30f6340ce5f0524c65d0fac0d57fb0b516454fe299f5a42546a62b55cb5f489dae134480fd195cb13f3465861d039c21e2800fd8508306f103c9208854406dce725eb5f93ae208ade227707c5435af52e484df7434951c45a1bc844f9207fcebddc1c5aa875364a27f64a1c3b43914846a6fa8dca8759f62146409e80efe7fb29f16289479f6445bf88568b4007bd81315b9d40fce3a6fc6026a99ded61cd9fdd440c85509142efb2e5e6df47bd3d08632a30008f58d82963eb73909f003b49165348442274b0cdd4030c5d2946a208ee7b8b9439c2205f92cb2e340a4c7bf832641731778b455b3d58f7292e544e46acdfa7f8bdeeaa45b57d177fa51629bee494","isRememberEnabled":true,"rememberDurationInDays":90,"staticryptSaltUniqueVariableName":"6cea49b67af179305293a23c2d3302db"};
 
             // you can edit these values to customize some of the behavior of StatiCrypt
             const templateConfig = {
@@ -848,7 +849,7 @@ exports.init = init;
 
                     // show the remember me checkbox
                     if (isRememberEnabled) {
-                        document.getElementById("staticrypt-remember-label").classList.remove("hidden");
+                        /* Preview: "remember me" is always on and the box stays hidden, so the password is asked once. */
                     }
                 }
             };
